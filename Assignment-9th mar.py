@@ -1,3 +1,4 @@
+
 import numpy as np
 from sklearn.linear_model import LinearRegression
 
@@ -10,5 +11,6 @@ model.fit(area, price)
 
 new_area = int(input("Enter area of house (sq.ft): "))
 predicted_price = model.predict([[new_area]])
+
 
 print(f"Predicted Price: {predicted_price[0]:.2f} lakhs")

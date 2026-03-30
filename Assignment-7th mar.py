@@ -1,3 +1,4 @@
+
 import numpy as np
 import pandas as pd
 from sklearn.neighbors import NearestNeighbors
@@ -45,5 +46,6 @@ recommended_movies = []
 for movie in df.columns:
     if target_ratings[movie] == 0 and neighbor_ratings[movie] > 0:
         recommended_movies.append(movie)
+
 
 print("\nRecommended Movies for", target_user, ":\n", recommended_movies)
